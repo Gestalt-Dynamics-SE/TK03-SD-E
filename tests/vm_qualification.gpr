@@ -1,0 +1,14 @@
+project VM_Qualification is
+   for Source_Dirs use ("../moteur-ada/src", ".");
+   for Object_Dir use "../build/vm-test-obj";
+   for Exec_Dir use "../build/vm-test-bin";
+   for Main use ("vm_preparer_sudo.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+   package Linker is
+      for Default_Switches ("Ada") use
+        ("-lselinux", "-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end VM_Qualification;

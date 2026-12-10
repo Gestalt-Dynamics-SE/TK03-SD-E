@@ -1,0 +1,7 @@
+/build/
+/target/
+**/target/
+**/build/
+*.core
+.env
+*.pem

@@ -1,0 +1,13 @@
+project Authentification is
+   for Source_Dirs use ("moteur-ada/src");
+   for Object_Dir use "build/authentification/obj";
+   for Exec_Dir use "build/bin";
+   for Main use ("gd_fido2_auth.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+   package Linker is
+      for Default_Switches ("Ada") use ("-lselinux", "-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end Authentification;

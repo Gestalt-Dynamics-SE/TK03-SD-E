@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <vendor>Gestalt Dynamics-SE</vendor>
+  <action id="org.gestalt-dynamics.sorry-dave-esc.authentication">
+    <description>Manage Sorry-Dave-esc authentication and recovery</description>
+    <description xml:lang="fr">Gérer l'authentification et la restauration Sorry-Dave-esc</description>
+    <message>Administrator authentication is required to manage FIDO2 enrollment and sudo authentication.</message>
+    <message xml:lang="fr">Une authentification administrateur est nécessaire pour gérer les clés FIDO2 et l'authentification sudo.</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/gestalt-fido2/gd_fido2_auth</annotate>
+  </action>
+</policyconfig>

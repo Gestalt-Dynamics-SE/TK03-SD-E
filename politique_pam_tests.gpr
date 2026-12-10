@@ -1,0 +1,13 @@
+project Politique_Pam_Tests is
+   for Source_Dirs use ("moteur-ada/src", "tests");
+   for Object_Dir use "build/politique-pam-obj";
+   for Exec_Dir use "build/bin";
+   for Main use ("politique_pam_tests.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+   package Linker is
+      for Default_Switches ("Ada") use ("-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end Politique_Pam_Tests;

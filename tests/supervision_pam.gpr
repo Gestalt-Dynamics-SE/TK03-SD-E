@@ -1,0 +1,13 @@
+project Supervision_Pam is
+   for Source_Dirs use (".", "../moteur-ada/src");
+   for Object_Dir use "../build/supervision-tests/obj";
+   for Exec_Dir use "../build/supervision-tests";
+   for Main use ("test_supervision_pam.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+   package Linker is
+      for Default_Switches ("Ada") use ("-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end Supervision_Pam;

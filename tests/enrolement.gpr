@@ -1,0 +1,15 @@
+project Enrolement is
+   for Source_Dirs use ("../moteur-ada/src", "enrolement");
+   for Object_Dir use "../build/enrolement-obj";
+   for Exec_Dir use "../build/enrolement-bin";
+   for Main use ("enrolement_tests.adb", "outil_enrolement_simule.adb",
+                 "outil_enrolement_bruyant.adb", "outil_enrolement_bloque.adb",
+                 "outil_enrolement_attente.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+   package Linker is
+      for Default_Switches ("Ada") use ("-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end Enrolement;

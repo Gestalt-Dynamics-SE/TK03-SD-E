@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sorry-Dave-esc
+Comment=Clés FIDO2 et accès sudo — lecture locale au démarrage
+Exec=/usr/bin/env QT_QUICK_BACKEND=software QT_QPA_PLATFORMTHEME=generic /usr/libexec/gestalt-fido2/gestalt-fido2
+Terminal=false
+Categories=System;Security;
+StartupNotify=true

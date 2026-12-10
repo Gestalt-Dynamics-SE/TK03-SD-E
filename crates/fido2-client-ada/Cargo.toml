@@ -1,0 +1,11 @@
+[package]
+name = "fido2-client-ada"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+serde_json = "=1.0.154"

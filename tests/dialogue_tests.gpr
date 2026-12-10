@@ -1,0 +1,13 @@
+project Dialogue_Tests is
+   for Source_Dirs use ("../moteur-ada/src", ".");
+   for Object_Dir use "../build/dialogue-obj";
+   for Exec_Dir use "../build/dialogue-bin";
+   for Main use ("dialogue_scenarios.adb");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+   package Linker is
+      for Default_Switches ("Ada") use ("-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end Dialogue_Tests;

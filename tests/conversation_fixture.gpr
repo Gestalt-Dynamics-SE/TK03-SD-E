@@ -1,0 +1,16 @@
+project Conversation_Fixture is
+   for Source_Dirs use (".");
+   for Source_Files use ("conversation_fixture.ads", "conversation_fixture.adb");
+   for Object_Dir use "../build/conversation-tests/fixture-obj";
+   for Library_Dir use "../build/conversation-tests/module";
+   for Library_Name use "conversation_fixture";
+   for Library_Kind use "dynamic";
+   for Library_Interface use ("conversation_fixture");
+   for Library_Standalone use "encapsulated";
+   for Library_Auto_Init use "true";
+   for Library_Options use ("-Wl,--warn-execstack", "-Wl,--fatal-warnings", "-lpam");
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwe", "-gnata", "-gnato", "-g", "-O1");
+   end Compiler;
+end Conversation_Fixture;

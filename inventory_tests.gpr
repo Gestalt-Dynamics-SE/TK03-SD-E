@@ -1,0 +1,9 @@
+project Inventory_Tests extends "fido2.gpr" is
+   for Source_Dirs use ("moteur-ada/src", "tests");
+   for Object_Dir use "build/test-obj";
+   for Exec_Dir use "build/bin";
+   for Main use ("inventory_probe.adb");
+   package Linker is
+      for Default_Switches ("Ada") use ("-Wl,--fatal-warnings", "-Wl,--warn-execstack");
+   end Linker;
+end Inventory_Tests;
