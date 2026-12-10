@@ -77,10 +77,11 @@ Windows reste une cible de portage ; aucun exécutable Windows n'est livré.
 
 ## Gold build
 
-Aucune définition ou recette « gold build » n'a été retrouvée dans les éléments
-du projet. La 007 n'est donc pas renommée « gold ». Les mentions de GNU `gold`
-dans l'historique concernent un éditeur de liens, pas un statut de livraison.
-Voir le statut explicite dans les guides de construction.
+Le responsable a fourni l'exemple KMCD : un Gold est une compilation personnelle
+optimisée pour le CPU de sa machine, avec une portabilité volontairement limitée.
+L'[adaptation Ada/Rust/Qt](docs/construction/GOLDBUILD.md) est documentée ; aucun
+profil ni paquet Gold Sorry-Dave-esc n'est encore construit ou qualifié.
+La 007 générique n'est pas renommée « gold » et aucun gain n'est annoncé sans mesure.
 
 ## Licence
 

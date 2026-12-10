@@ -8,7 +8,7 @@ Ces guides concernent Linux x86-64, version `0.1.0`, candidate `007`. Ils distin
 | Construire les moteurs et le DEB Debian 12 | [Debian 12 / GNAT 12](DEBIAN12-DEB.md) |
 | Construire les RPM Fedora 45 et leurs symboles de débogage | [Fedora 45 / GNAT 16](FEDORA45-RPM.md) |
 | Comprendre les candidates précédentes | [Historique 004–007](HISTORIQUE.md) |
-| Comprendre le statut du profil « GoldBuild » | [GOLDBUILD](GOLDBUILD.md) |
+| Comprendre le Gold personnel par CPU et son adaptation encore à implémenter | [GOLDBUILD](GOLDBUILD.md) |
 
 ## Ce qui a effectivement été vérifié
 
